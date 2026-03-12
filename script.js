@@ -26,7 +26,7 @@ var markers = [
         coords: [34.1341, -118.3215],
         popup: `
 <div class="popup">
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Hollywood_Sign.jpg">
+<img src="sign.jpg">
 <h3>Hollywood Sign</h3>
 <p>Puissance culturelle de l'industrie cinématographique américaine.</p>
 <a class="arrow" href="hollywood.html" onclick="closePopup()">➜</a>
@@ -244,4 +244,5 @@ map.on('click', function() {
             layer._popupClicked = false;
         }
     });
+
 });
